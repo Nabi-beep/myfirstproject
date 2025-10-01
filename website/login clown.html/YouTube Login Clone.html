@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- saved from url=(0034)http://127.0.0.1:5500/youtube.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Login Clone</title>
+   <style>
+    /* Reset and basics */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Centering the form */
+.login-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+/* Card styling */
+.login-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+/* Logo & header */
+.logo {
+  width: 100px;
+  margin-bottom: 1.5rem;
+}
+.login-card h2 {
+  margin-bottom: 1.5rem;
+  color: #202124;
+}
+
+/* Inputs */
+.input-group input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.login-card button:hover {
+  background-color: #1669c1;
+}
+
+/* Links and text */
+.login-card .forgot {
+  display: block;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  color: #1a73e8;
+}
+.login-card .forgot:hover {
+  text-decoration: underline;
+}
+.login-card p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.login-card p a {
+  color: #1a73e8;
+}
+
+   </style>
+</head>
+<body>
+  <div class="login-wrapper">
+    <form class="login-card">
+      <img style="width: 80px;height: 50px;border-radius: 20px;" src="./YouTube Login Clone_files/youtube.png" alt="">
+      <h2>Sign in</h2>
+      <div class="input-group">
+        <input type="email" placeholder="Email or phone" required="">
+      </div>
+      <div class="input-group">
+        <input type="password" placeholder="Password" required="">
+      </div>
+      <button type="submit">Next</button>
+      <a href="http://127.0.0.1:5500/youtube.html#" class="forgot">Forgot email?</a>
+      <hr>
+      <p>Don’t have an account? <a href="http://127.0.0.1:5500/youtube.html#">Create account</a></p>
+    </form>
+  </div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
